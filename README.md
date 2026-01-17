@@ -1,4 +1,4 @@
-# 🎮 Gaming BI Analytics Dashboard
+#  Gaming BI Analytics Dashboard
 
 ## Overview
 This project analyzes player engagement, retention, and monetization for an online game using BI best practices.
