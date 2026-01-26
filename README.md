@@ -1,7 +1,7 @@
 #  Gaming BI Analytics Dashboard
 
 ## Overview
-This project analyzes player engagement, retention, and monetization for an online game using BI best practices.
+This project analyzes global video game sales to identify trends by platform, genre, and region using SQL
 
 ## Tools Used
 - SQL (SQLite)
